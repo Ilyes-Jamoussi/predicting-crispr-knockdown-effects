@@ -1,0 +1,7 @@
+data/
+predictions.csv
+knockdown/artifacts/
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
